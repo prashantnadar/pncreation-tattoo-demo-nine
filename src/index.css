@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oswald", sans-serif;
+  --font-editorial: "Rozha One", Georgia, serif;
+  --font-sans: "Raleway", sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: #171717;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  color: #fff;
+  background: #373737;
+}
+
+.hero-section {
+  background-image:
+    linear-gradient(90deg, rgb(0 0 0 / 8%) 0%, rgb(0 0 0 / 24%) 46%, rgb(0 0 0 / 58%) 100%),
+    url("/images/background/banner.jpg");
+}
+
+.interview-section {
+  background-image: url("/images/background/banner-2.jpg");
+}
+
+.button {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 14px 22px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.button-light {
+  border: 1px solid rgb(255 255 255 / 70%);
+  color: white;
+}
+
+.button-light:hover {
+  border-color: white;
+  background: white;
+  color: #111;
+}
+
+.button-dark {
+  border: 1px solid #111;
+  background: #111;
+  color: white;
+}
+
+.button-dark:hover {
+  background: transparent;
+  color: #111;
+}
+
+.gallery-tile {
+  aspect-ratio: 0.78;
+}
+
+.form-field {
+  display: grid;
+  gap: 10px;
+  color: #303030;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid #d5d3cf;
+  border-radius: 0;
+  background: transparent;
+  padding: 15px 16px;
+  color: #171717;
+  font-size: 14px;
+  letter-spacing: normal;
+  outline: none;
+  text-transform: none;
+  transition: border-color 180ms ease;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: #171717;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #888;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
